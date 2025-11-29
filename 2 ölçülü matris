@@ -1,0 +1,43 @@
+include <iostream>
+using namespace std;
+int main() {
+    int matris[3][3];
+    int cəm=0;
+    int hasil=1;
+    for(int i=0;i<3;i++){
+        for(int j=0;j<3;j++){
+            cout<<"matrisin "<<i<<"x"<<j<<" xanasını daxil edin"<<endl;
+            cin>>matris[i][j];
+            cəm+=matris[i][j];
+            hasil*=matris[i][j];
+            }
+    }    
+    cout << endl;
+    int max=matris[0][0];
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
+            if (matris[i][j] > max) {
+                max = matris[i][j];
+            }
+        }
+    }
+    int min=matris[0][0];
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
+            if (matris[i][j] < min) {
+                min = matris[i][j];
+            }
+        }
+    }
+     for(int i=0;i<3;i++){
+        for(int j=0;j<3;j++){
+    cout<<matris[i][j]<<" ";
+      }
+     cout<<endl;
+ }
+ cout<<"cəm="<<cəm<<endl;
+ cout<<"hasil="<<hasil<<endl;
+ cout << "Matrisin maksimum elementi: " << max << endl;
+ cout << "Matrisin minimum elementi: " << min << endl;
+    return 0;
+}
